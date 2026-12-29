@@ -22,7 +22,6 @@ Here are some ideas to get you started:
 
 ***
 
-
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=robleslf&theme=github-compact&area=true&hide_border=true" width="800" alt="Activity Graph" />
 </p>
@@ -46,4 +45,10 @@ Here are some ideas to get you started:
   </tr>
 </table>
 
+<br/>
 
+<div align="center">
+  <img src="./assets/footer.svg" alt="Catedral de León y Urraca" width="100%" />
+  <br/><br/>
+  <sub>Copyright © 2026-present <a href="https://github.com/robleslf">robleslf</a></sub>
+</div>
