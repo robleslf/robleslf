@@ -1,0 +1,73 @@
+<svg width="800" height="135" viewBox="0 0 800 135" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Línea base con hueco para la cola de la urraca -->
+  <line x1="20" y1="112" x2="262" y2="112" stroke="#7c7f93" stroke-width="2" stroke-linecap="round" />
+  <line x1="279" y1="112" x2="780" y2="112" stroke="#7c7f93" stroke-width="2" stroke-linecap="round" />
+
+  <!-- URRACA POSADA A LA IZQUIERDA (Mirando hacia la catedral) -->
+  <g transform="translate(30, 40)" stroke="#7c7f93" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path
+      d="M 276 36 C 280 31, 287 30, 291 33 L 302 35 L 291 39 C 293 42, 292 45, 290 47 C 285 48, 280 46, 278 43 Z"
+      fill="#7c7f93"
+      fill-opacity="0.16"
+    />
+    <path d="M 291 36 L 300 35" stroke-width="1.3" />
+    <circle cx="288" cy="34.2" r="1.1" fill="#7c7f93" stroke="none" />
+    <path d="M 290 47 C 292 54, 288 62, 278 65 C 272 66, 266 64, 262 62" />
+    <path d="M 276 36 C 272 39, 268 44, 265 49" />
+    <path d="M 278 43 C 274 44, 271 46, 271 49 C 274 49, 277 47, 278 45" />
+    <path
+      d="M 278 45 C 275 53, 267 59, 256 64 C 259 57, 265 51, 271 49 Z"
+      fill="#7c7f93"
+      fill-opacity="0.16"
+    />
+    <path
+      d="M 258 58 L 212 88 L 214 90 L 262 62 Z"
+      fill="#7c7f93"
+      fill-opacity="0.16"
+    />
+    <path d="M 234 75 L 222 83 L 225 84.5 L 241 74" />
+    <path d="M 273 65 L 272 72 M 269.5 72 L 274.5 72" />
+    <path d="M 278 64 L 278 72 M 275.5 72 L 280.5 72" />
+  </g>
+
+  <!-- CATEDRAL DE LEÓN -->
+  <g transform="translate(35, 0)" stroke="#7c7f93" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 344 112 L 344 52 L 364 52 L 364 112" />
+    <line x1="349" y1="52" x2="349" y2="112" stroke-width="1.1" />
+    <line x1="359" y1="52" x2="359" y2="112" stroke-width="1.1" />
+    <path d="M 352 70 L 352 59 Q 354 56, 356 59 L 356 70" stroke-width="1.2" />
+    <path d="M 344 52 L 344 45 L 346 52 M 362 52 L 364 45 L 364 52" stroke-width="1.2" />
+    <path d="M 347 52 L 354 20 L 361 52" fill="#7c7f93" fill-opacity="0.1" />
+    <line x1="354" y1="20" x2="354" y2="15" />
+
+    <path d="M 436 112 L 436 50 L 456 50 L 456 112" />
+    <line x1="441" y1="50" x2="441" y2="112" stroke-width="1.1" />
+    <line x1="451" y1="50" x2="451" y2="112" stroke-width="1.1" />
+    <path d="M 444 68 L 444 57 Q 446 54, 448 57 L 448 68" stroke-width="1.2" />
+    <circle cx="446" cy="76" r="2.3" stroke-width="1.2" />
+    <path d="M 436 50 L 436 43 L 438 50 M 454 50 L 456 43 L 456 50" stroke-width="1.2" />
+    <path d="M 439 50 L 446 16 L 453 50" fill="#7c7f93" fill-opacity="0.1" />
+    <line x1="446" y1="16" x2="446" y2="11" />
+
+    <path d="M 364 73 Q 370 67, 376 65 M 364 85 Q 370 79, 376 77" stroke-width="1.3" />
+    <path d="M 436 73 Q 430 67, 424 65 M 436 85 Q 430 79, 424 77" stroke-width="1.3" />
+
+    <path d="M 376 112 L 376 60 L 400 34 L 424 60 L 424 112" />
+    <path d="M 376 60 L 376 50 M 424 60 L 424 50" stroke-width="1.3" />
+    <line x1="400" y1="34" x2="400" y2="28" />
+    <path d="M 382 60 L 400 41 L 418 60" stroke-width="1.1" />
+
+    <path d="M 385 87 L 385 73 Q 385 60, 400 55 Q 415 60, 415 73 L 415 87" stroke-width="1.3" />
+    <circle cx="400" cy="73" r="10.5" fill="#7c7f93" fill-opacity="0.08" />
+    <circle cx="400" cy="73" r="3.5" stroke-width="1.1" />
+    <line x1="400" y1="62.5" x2="400" y2="83.5" stroke-width="0.9" />
+    <line x1="389.5" y1="73" x2="410.5" y2="73" stroke-width="0.9" />
+    <line x1="392.6" y1="65.6" x2="407.4" y2="80.4" stroke-width="0.9" />
+    <line x1="407.4" y1="65.6" x2="392.6" y2="80.4" stroke-width="0.9" />
+
+    <line x1="376" y1="88" x2="424" y2="88" stroke-width="1.2" />
+    <path d="M 379 112 L 379 101 Q 379 95, 384.5 93 Q 390 95, 390 101 L 390 112" stroke-width="1.3" />
+    <path d="M 392 112 L 392 99 Q 392 92, 400 90 Q 408 92, 408 99 L 408 112" fill="#7c7f93" fill-opacity="0.12" />
+    <path d="M 410 112 L 410 101 Q 410 95, 415.5 93 Q 421 95, 421 101 L 421 112" stroke-width="1.3" />
+  </g>
+</svg>
